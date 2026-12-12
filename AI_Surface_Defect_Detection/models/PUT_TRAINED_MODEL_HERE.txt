@@ -1,0 +1,1 @@
+Run python train_model.py after placing the dataset. The script creates defect_classifier.joblib here. Upload that model file to GitHub for deployment.
